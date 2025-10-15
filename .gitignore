@@ -1,0 +1,13 @@
+# Arduino IDE build artifacts
+*.hex
+*.elf
+*.bin
+*.eep
+*.map
+*.lk
+*.tmp
+*.log
+
+# Arduino temporary files
+*.ino.skp
+*.bak
